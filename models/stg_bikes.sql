@@ -1,0 +1,1 @@
+select cast(dteday as date) as data, cast(season as varchar) as estacao, cast(weathersit as varchar) as clima, cast(weekday as varchar) as dia_semana, cast(cnt as bigint) as viagens, cast(casual as bigint) as casual, cast(registered as bigint) as registered from {{ ref('day') }}

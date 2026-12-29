@@ -1,0 +1,42 @@
+version: 2
+models:
+  - name: stg_bikes
+    columns:
+      - name: data
+        data_tests: [not_null, unique]
+      - name: viagens
+        data_tests: [not_null]
+      - name: casual
+        data_tests: [not_null]
+      - name: registered
+        data_tests: [not_null]
+  - name: mensal
+    columns:
+      - name: mes
+        data_tests: [not_null, unique]
+      - name: viagens
+        data_tests: [not_null]
+  - name: anual
+    columns:
+      - name: ano
+        data_tests: [not_null, unique]
+      - name: viagens
+        data_tests: [not_null]
+  - name: estacao
+    columns:
+      - name: estacao
+        data_tests: [not_null, unique]
+      - name: viagens
+        data_tests: [not_null]
+  - name: clima
+    columns:
+      - name: clima
+        data_tests: [not_null, unique]
+      - name: viagens
+        data_tests: [not_null]
+  - name: dia_semana
+    columns:
+      - name: dia_semana
+        data_tests: [not_null, unique]
+      - name: viagens
+        data_tests: [not_null]

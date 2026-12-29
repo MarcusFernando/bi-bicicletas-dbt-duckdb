@@ -1,0 +1,7 @@
+target/
+logs/
+.venv/
+__pycache__/
+.pytest_cache/
+.user.yml
+bikes.duckdb

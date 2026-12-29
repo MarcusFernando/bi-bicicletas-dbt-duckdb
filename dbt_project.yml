@@ -1,0 +1,10 @@
+name: bikes
+version: '1.0'
+config-version: 2
+profile: bikes
+model-paths: [models]
+seed-paths: [seeds]
+test-paths: [dbt_tests]
+models:
+  bikes:
+    +materialized: table

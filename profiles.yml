@@ -1,0 +1,7 @@
+bikes:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: bikes.duckdb
+      threads: 2
